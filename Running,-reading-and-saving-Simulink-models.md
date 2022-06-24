@@ -21,3 +21,7 @@ This file is oriented to run a Simulink model in an iterative way using the prev
 ![](https://github.com/Almero01/Simulink_Running_Reporting/blob/main/images/script.png) 
 
 All the results of each simulation are going to be saved in a structure called 'results_msd'
+
+### save_xls.m
+
+This file is oriented to save all the results of the simulations into a xls file. Technically, if the previous two functions run without problem, this should not have any problem neither. This function does not have optional parameters. 
