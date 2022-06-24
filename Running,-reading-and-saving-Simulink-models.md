@@ -25,3 +25,7 @@ All the results of each simulation are going to be saved in a structure called '
 ### save_xls.m
 
 This file is oriented to save all the results of the simulations into a xls file. Technically, if the previous two functions run without problem, this should not have any problem neither. This function does not have optional parameters. 
+
+
+# Running all together
+If the functions are checked and right, you can use, for example, a brief script as 'All_function.m' to run the three function together. 
